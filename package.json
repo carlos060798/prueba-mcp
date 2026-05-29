@@ -1,0 +1,16 @@
+{
+  "name": "prueba-mcp",
+  "version": "1.0.0",
+  "description": "Proyecto de prueba para MCP con validación de email",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": ["mcp", "email", "validation"],
+  "author": "carlos060798",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
